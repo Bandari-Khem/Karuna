@@ -1,6 +1,6 @@
-/* ================================
+/* 
    eLibrary - About Page
-   ================================ */
+    */
 
 * {
     margin: 0;
@@ -24,9 +24,9 @@ a {
     text-decoration: none;
 }
 
-/* ================================
+/* 
    NAVIGATION
-   ================================ */
+   */
 
 .navbar {
     min-height: 8dvh;
@@ -83,14 +83,13 @@ a {
     transform: rotate(100deg);
 }
 
-/* ================================
-   HERO
-   ================================ */
+/* 
+   HERO*/
 
 .hero {
     min-height: auto;
-    /* Replace library.jpg with your own image */
-    background-image: url("../images/home.jpg");
+   
+    background-image: url("home.jpg");
     background-size: cover;
     background-position: center;
 
@@ -143,9 +142,7 @@ a {
     color: rgba(255, 255, 255, 0.9);
 }
 
-/* ================================
-   CARDS SECTION
-   ================================ */
+/* CARDS SECTION */
 
 .cards-section {
     padding: 75px 5% 85px;
@@ -292,9 +289,9 @@ a {
     padding-top: 1.5rem;
 }
 
-/* ================================
+/* 
    BUTTONS
-   ================================ */
+    */
 
 .btn {
     justify-content: center;
@@ -335,9 +332,9 @@ a {
     transform: translateY(-3px);
 }
 
-/* ================================
+/* 
    TESTIMONIALS
-   ================================ */
+    */
 
 .testimonials {
     background: rgb(202, 185, 185);
@@ -395,9 +392,9 @@ a {
     font-size: 1.2rem;
 }
 
-/* ================================
+/* 
    FINAL CTA
-   ================================ */
+    */
 
 .cta {
     max-width: 80%;
@@ -435,9 +432,9 @@ a {
     flex-shrink: 0;
 }
 
-/* ================================
+/* 
    FOOTER
-   ================================ */
+    */
 
 .footer {
     background: #171a21;
@@ -498,9 +495,9 @@ a {
     transform: translateX(4px);
 }
 
-/* ================================
+/* 
    TABLET
-   ================================ */
+    */
 
 @media (max-width: 900px) {
 
@@ -537,9 +534,9 @@ a {
     }
 }
 
-/* ================================
+/* 
    MOBILE
-   ================================ */
+    */
 
 @media (max-width: 600px) {
 
